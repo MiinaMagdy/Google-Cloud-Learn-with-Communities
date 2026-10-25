@@ -6,7 +6,7 @@
 
 ## Labs
 
-- [ ] [Service Accounts and Roles: Fundamentals](labs/01-service-accounts-and-roles-fundamentals/) — lab `568119`
-- [ ] [Configuring IAM Permissions with gcloud](labs/02-configuring-iam-permissions-with-gcloud/) — lab `568120`
+- [x] [Service Accounts and Roles: Fundamentals](labs/01-service-accounts-and-roles-fundamentals/) — lab `568119`
+- [x] [Configuring IAM Permissions with gcloud](labs/02-configuring-iam-permissions-with-gcloud/) — lab `568120`
 - [ ] [IAM Custom Roles](labs/03-iam-custom-roles/) — lab `568121`
 - [ ] [Challenge Lab](labs/04-challenge-lab/) — lab `568122`
